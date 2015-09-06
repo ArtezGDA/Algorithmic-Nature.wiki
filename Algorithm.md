@@ -1,0 +1,1 @@
+A fixed, step-by-step procedure designed to lead to the solution of a problem.
