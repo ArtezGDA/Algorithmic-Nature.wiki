@@ -15,3 +15,8 @@ For the following words we created a page to describe them:
 - [[Boolean Logic]]
 - [[Mnemonic]]
 - [[Subroutine]]
+
+----
+#### Acknowledgements:
+
+Some of the texts of the glosses have been borrowed from the movie **A Computer Glossary**, made by *Charles* and *Ray Eames* as commissioned by *IBM* (1968)
