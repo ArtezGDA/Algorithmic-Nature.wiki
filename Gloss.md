@@ -1,0 +1,1 @@
+An interpretation; a note of explanation.
