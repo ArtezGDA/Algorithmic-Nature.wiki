@@ -1,0 +1,1 @@
+An easy remembered code word that stands for one or more computer instructions.
