@@ -1,0 +1,1 @@
+A graphic version of a program, in which symbols are used to represent operations.
