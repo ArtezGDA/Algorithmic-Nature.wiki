@@ -1,0 +1,1 @@
+A symbolic way of stating a problem in terms of yes or no decisions.
