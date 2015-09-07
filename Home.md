@@ -8,12 +8,14 @@ To help us understand all the terms and techniques used in this course, this doc
 
 For the following words we created a page to describe them:
 
+- [[Algorithm]]
+- [[Boolean Logic]]
 - [[Flowchart]]
 - [[Gloss]]
 - [[Glossary]]
-- [[Algorithm]]
-- [[Boolean Logic]]
 - [[Mnemonic]]
+- [[Recursion]]
+- [[Recursive function]]
 - [[Subroutine]]
 
 ----
