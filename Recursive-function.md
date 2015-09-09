@@ -1,0 +1,1 @@
+A function which uses [[Recursion]] to solve a problem by solving smaller instances of the same problem. A recursive function is a function in which the function being defined is applied within its own definition.
