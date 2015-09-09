@@ -1,0 +1,1 @@
+The process of repeating items in a self-similar way. E.g. see [[Recursion]]
