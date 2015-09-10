@@ -1,4 +1,4 @@
-A statement in a computer program to set value to a variable. Most often the [[Mnemonic]] for the command, or *Assignment [[Operator]]* is the equal sign (`=`).  
+A statement in a computer program to set value to a variable. Most often the [[Mnemonic]] for the command, or **Assignment [[Operator]]** is the equal sign (`=`).  
 
 E.g.  
 `int x = 42`  
