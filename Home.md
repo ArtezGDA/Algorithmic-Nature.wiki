@@ -19,6 +19,7 @@ For the following words we created a page to describe them:
 - [[Recursive function]]
 - [[Subroutine]]
 - [[Variable Assignment]]
+- [[New Term]]
 
 ----
 #### Acknowledgements:
