@@ -1,0 +1,1 @@
+The [[Operator]] used to compare two values
