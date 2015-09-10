@@ -14,9 +14,11 @@ For the following words we created a page to describe them:
 - [[Gloss]]
 - [[Glossary]]
 - [[Mnemonic]]
+- [[Operator]]
 - [[Recursion]]
 - [[Recursive function]]
 - [[Subroutine]]
+- [[Variable Assignment]]
 
 ----
 #### Acknowledgements:
