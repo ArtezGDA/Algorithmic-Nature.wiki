@@ -1,0 +1,1 @@
+A flowchart is a type of diagram that represents an algorithm, workflow or process, and the connecting between them.
