@@ -1,1 +1,1 @@
-This wiki is used as a general lookup and documentation for the *Media Design* course. If you want to create a new gloss for a terminology or technique you need some clarification about, just add the term to the wiki like this `[[New Page]]` and add this to the index.
+This wiki is used as a general lookup and documentation for the *Media Design* course. If you want to create a new gloss for a terminology or technique you need some clarification about, just add the term to the wiki like this `[[New Page]]` and append the term to the list on the main page.
