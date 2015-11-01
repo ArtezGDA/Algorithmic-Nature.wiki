@@ -1,1 +1,1 @@
-A flowchart is a type of diagram that represents an algorithm, workflow or process, and the connecting between them.
+This wiki is used as a general lookup and documentation for the *Media Design* course. If you want to create a new gloss for a terminology or technique you need some clarification about, just add the term to the wiki like this `[[New Page]]` and add this to the index.
