@@ -27,6 +27,15 @@ For the following words we created a page to describe them:
 - [[append]]
 - [[pop]]
 - [[key]]
+- [[Waar gebruik je een # voor in de terminal of plotdevice?]]
+- [[Kun je met Help my Func een functie omschrijven? Wat kan je met Help my Func doen?]]
+- [[Wat is een %s? Wat doet het? Wanneer gebruik je het?]]
+- [[Kan je de variabelen ook zomaar midden in een zin zetten?]]
+- [[Waar is de % percentage voor?]]
+- [[Waarom mag je geen komma gebruiken in “%.2f” (7,5) / (7.5)]]
+- [[Is ken een variabele?]]
+- [[Waarom maak je een lege lijst aan? []]]
+- [[Kan je min - gebruiken in collections? [1,2,3] - [4,5]?]]
 
 ----
 #### Acknowledgements:
