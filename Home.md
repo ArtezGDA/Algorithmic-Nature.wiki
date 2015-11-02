@@ -20,6 +20,13 @@ For the following words we created a page to describe them:
 - [[Subroutine]]
 - [[Variable Assignment]]
 - [[Vragen]]
+- [[interactive interperter]]
+- [[parameters]]
+- [doctring]]
+- [[string concatention]]
+- [[append]]
+- [[pop]]
+- [[key]]
 
 ----
 #### Acknowledgements:
