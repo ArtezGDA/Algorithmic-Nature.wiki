@@ -22,7 +22,7 @@ For the following words we created a page to describe them:
 - [[Vragen]]
 - [[interactive interperter]]
 - [[parameters]]
-- [doctring]]
+- [[doctring]]
 - [[string concatention]]
 - [[append]]
 - [[pop]]
