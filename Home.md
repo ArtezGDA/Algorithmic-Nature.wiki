@@ -11,6 +11,7 @@ For the following words we created a page to describe them:
 - [[Algorithm]]
 - [[append]]
 - [[Boolean Logic]]
+- [[Comment]]
 - [[Flowchart]]
 - [[Gloss]]
 - [[Glossary]]
