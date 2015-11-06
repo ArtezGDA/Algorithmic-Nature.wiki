@@ -25,10 +25,10 @@ Om documentatie te schrijven die in de `help()` te zien zet je je text in een [[
 
 #### Waar is de % percentage voor?
 
-#### Waarom mag je geen komma gebruiken in “%.2f” (7,5) / (7.5)
+#### Waarom mag je geen komma gebruiken in `“%.2f”` (7,5) / (7.5)
 
 #### Is ken een variabele?
 
-#### Waarom maak je een lege lijst aan? []
+#### Waarom maak je een lege lijst aan? `[]`
 
-#### Kan je min - gebruiken in collections? [1,2,3] - [4,5]?
+#### Kan je min - gebruiken in collections? `[1,2,3] - [4,5]`?
