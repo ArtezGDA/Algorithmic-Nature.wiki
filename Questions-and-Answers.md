@@ -16,14 +16,19 @@ Bijvoorbeeld om help over de _noise_ module te lezen in de [[Interactive Interpr
 >>> help(noise)
 ```
 
-Als je zelf een module of een functie programmeert in python, zou je ook zelf de documentatie voor die module of functie kunnen schrijven. (Of eigenlijk moeten schrijven als je je module ook door anderen wil laten gebruiken).   
+Als je zelf een module of een functie programmeert in python, zou je ook zelf de documentatie voor die module of functie kunnen schrijven. (Of eigenlijk zou je die documentatie **moeten** schrijven als je je module ook door anderen wil laten gebruiken).   
 Om documentatie te schrijven die in de `help()` te zien zet je je text in een [[Docstring]]
 
+#### Wat is een %s? Wat doet het? Wanneer gebruik je het?
 
-- [[Wat is een %s? Wat doet het? Wanneer gebruik je het?]]
-- [[Kan je de variabelen ook zomaar midden in een zin zetten?]]
-- [[Waar is de % percentage voor?]]
-- [[Waarom mag je geen komma gebruiken in “%.2f” (7,5) / (7.5)]]
-- [[Is ken een variabele?]]
-- [[Waarom maak je een lege lijst aan? []]]
-- [[Kan je min - gebruiken in collections? [1,2,3] - [4,5]?]]
+#### Kan je de variabelen ook zomaar midden in een zin zetten?
+
+#### Waar is de % percentage voor?
+
+#### Waarom mag je geen komma gebruiken in “%.2f” (7,5) / (7.5)
+
+#### Is ken een variabele?
+
+#### Waarom maak je een lege lijst aan? []
+
+#### Kan je min - gebruiken in collections? [1,2,3] - [4,5]?
