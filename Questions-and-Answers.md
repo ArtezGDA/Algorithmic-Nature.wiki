@@ -10,7 +10,14 @@ In de Terminal, als je interactief met python aan het spelen en testen bent, is 
 In python (in de interactive variant) bestaat de functie `help()`. Hiermee kan je meer te weten komen over een geladen python module of een specifieke functie.  
 Type `help(_naam_van_de_module_)` om de help pagina te openen. Als je de helper weer wil afsluiten type je **Q**
 
-Bijvoorbeeld om help over noise te lezen
+Bijvoorbeeld om help over de _noise_ module te lezen in de [[Interactive Interpreter]] van python:
+```
+>>> import noise
+>>> help(noise)
+```
+
+Als je zelf een module of een functie programmeert in python, zou je ook zelf de documentatie voor die module of functie kunnen schrijven. (Of eigenlijk moeten schrijven als je je module ook door anderen wil laten gebruiken).   
+Om documentatie te schrijven die in de `help()` te zien zet je je text in een [[Docstring]]
 
 
 - [[Wat is een %s? Wat doet het? Wanneer gebruik je het?]]
