@@ -37,6 +37,12 @@ For the following words we created a page to describe them:
 - [[Waarom maak je een lege lijst aan? []]]
 - [[Kan je min - gebruiken in collections? [1,2,3] - [4,5]?]]
 
+# General Questions and Answers
+
+Some questions (in Dutch) came up during the lesson. They are answered here:
+
+- [[Questions and Answers]]
+
 ----
 #### Acknowledgements:
 
