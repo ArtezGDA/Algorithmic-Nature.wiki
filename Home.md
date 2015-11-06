@@ -9,24 +9,23 @@ To help us understand all the terms and techniques used in this course, this doc
 For the following words we created a page to describe them:
 
 - [[Algorithm]]
+- [[append]]
 - [[Boolean Logic]]
 - [[Flowchart]]
 - [[Gloss]]
 - [[Glossary]]
+- [[Interactive Interpreter]]
+- [[Key]]
 - [[Mnemonic]]
 - [[Operator]]
+- [[Parameters]]
+- [[pop]]
 - [[Recursion]]
 - [[Recursive function]]
 - [[Subroutine]]
 - [[Variable Assignment]]
-- [[Vragen]]
-- [[interactive interperter]]
-- [[parameters]]
-- [[doctring]]
-- [[string concatention]]
-- [[append]]
-- [[pop]]
-- [[key]]
+- [[Docstring]]
+- [[String Concatention]]
 
 # General Questions and Answers
 
